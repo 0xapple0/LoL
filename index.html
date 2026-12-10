@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الببليوغرافيا وببليوغرافيا البحوث الوثائقية | بحث أكاديمي</title>
+<meta name="description" content="بحث أكاديمي عن الببليوغرافيا وببليوغرافيا البحوث الوثائقية: المفهوم، النشأة، الأنواع، خطوات الإعداد، والببليوغرافيا الرقمية.">
+<meta name="keywords" content="ببليوغرافيا, البحث الوثائقي, التوثيق, المصادر والمراجع, APA, MLA, شيكاغو">
+<meta name="theme-color" content="#0e1c33">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="الببليوغرافيا وببليوغرافيا البحوث الوثائقية">
+<meta property="og:description" content="دراسة في المفهوم والنشأة والأنواع ومناهج إعداد القوائم الببليوغرافية في البحوث الوثائقية.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230e1c33'/%3E%3Ctext x='50' y='70' font-size='62' text-anchor='middle' fill='%23d4b56a' font-family='serif'%3Eب%3C/text%3E%3C/svg%3E">
+<script>
+  document.documentElement.classList.add('js');
+  try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0e1c33; --navy-2:#17304f; --gold:#a97f25; --gold-2:#d4b56a; --gold-soft:#f5edd8;
+    --bg:#f5f2ea; --card:#ffffff; --tint:#faf7ef; --text:#2a2f3a; --muted:#667085; --line:#e8e1d1; --head:#0e1c33;
+    --shadow:0 1px 2px rgba(14,28,51,.04),0 12px 36px rgba(14,28,51,.07);
+  }
+  html.dark{
+    --bg:#08111f; --card:#0f1d33; --tint:#0b182b; --text:#d6dce8; --muted:#92a0b6; --line:#213450; --head:#f0e2bb;
+    --gold:#d4b56a; --gold-soft:#1a2a42; --shadow:0 1px 2px rgba(0,0,0,.3),0 12px 36px rgba(0,0,0,.3);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:92px}
+  body{margin:0;font-family:'IBM Plex Sans Arabic',sans-serif;background:var(--bg);color:var(--text);line-height:1.8;transition:background .3s,color .3s;-webkit-font-smoothing:antialiased}
+  .serif{font-family:'Amiri',serif}
+  [data-i]{display:inline-flex;align-items:center;justify-content:center}
+  [data-i] svg{width:1em;height:1em;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit}
+
+  /* top progress */
+  #topbar{position:fixed;top:0;right:0;height:3px;width:0;z-index:100;background:linear-gradient(90deg,var(--gold-2),#f3dc9c)}
+
+  /* nav */
+  .nav{position:fixed;inset:0 0 auto 0;z-index:50;color:#fff;transition:background .3s,box-shadow .3s}
+  .nav.solid{background:rgba(10,20,38,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 30px rgba(0,0,0,.2)}
+  .nav-in{max-width:1200px;margin:auto;padding:.8rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+  .brand{display:flex;align-items:center;gap:.7rem;font-family:'Amiri',serif;font-size:1.35rem;font-weight:700}
+  .brand-mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(135deg,var(--gold-2),#a97f25);color:var(--navy);display:grid;place-items:center;font-size:1.5rem;line-height:1;padding-bottom:4px}
+  .nav-links{display:none;gap:1.7rem;font-size:.92rem}
+  .nav-links a{opacity:.8;position:relative;padding:.25rem 0;transition:opacity .2s}
+  .nav-links a:hover{opacity:1}
+  .nav-links a::after{content:"";position:absolute;bottom:-3px;right:0;width:0;height:2px;background:var(--gold-2);transition:width .3s}
+  .nav-links a:hover::after{width:100%}
+  .nav-actions{display:flex;gap:.5rem}
+  .icon-btn{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:1.15rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:#fff;cursor:pointer;transition:.2s}
+  .icon-btn:hover{background:rgba(255,255,255,.2)}
+  .only-mobile{display:grid}
+  @media(min-width:1024px){.nav-links{display:flex}.only-mobile{display:none}}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;color:#fff;padding:9rem 1.25rem 9rem;
+    background:radial-gradient(900px 520px at 12% 8%,rgba(212,181,106,.17),transparent 60%),radial-gradient(700px 400px at 95% 90%,rgba(80,130,190,.18),transparent 60%),linear-gradient(160deg,#08111f 0%,#0f2342 55%,#1a3a5c 100%)}
+  .hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 90 90'%3E%3Cg fill='none' stroke='%23d4b56a' stroke-opacity='.2' stroke-width='1'%3E%3Cpath d='M45 0 90 45 45 90 0 45Z'/%3E%3Cpath d='M0 0h90v90H0z'/%3E%3Ccircle cx='45' cy='45' r='15'/%3E%3C/g%3E%3C/svg%3E");
+    -webkit-mask-image:linear-gradient(to bottom,#000 0%,transparent 80%);mask-image:linear-gradient(to bottom,#000 0%,transparent 80%)}
+  .hero-in{position:relative;max-width:1200px;margin:auto;display:grid;gap:3.5rem;align-items:center}
+  @media(min-width:1000px){.hero-in{grid-template-columns:1.1fr .9fr}}
+  .eyebrow{display:inline-flex;align-items:center;gap:.5rem;padding:.4rem 1.1rem;border:1px solid rgba(212,181,106,.45);border-radius:99px;color:var(--gold-2);font-size:.85rem;background:rgba(212,181,106,.08)}
+  .hero h1{font-family:'Amiri',serif;font-weight:700;font-size:clamp(2.5rem,5.6vw,4.5rem);line-height:1.3;margin:1.4rem 0 1.1rem}
+  .hero h1 em{font-style:normal;display:block;background:linear-gradient(90deg,#f3dc9c,var(--gold-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{color:#c3cfe0;line-height:2.1;font-size:1.1rem;max-width:36rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+  .btn{display:inline-flex;align-items:center;gap:.55rem;padding:.8rem 1.6rem;border-radius:12px;font-weight:600;transition:.25s;cursor:pointer;border:0;font-size:1rem}
+  .btn-gold{background:linear-gradient(135deg,#e6cd8d,#b48a2f);color:#0e1c33}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(212,181,106,.35)}
+  .btn-ghost{border:1px solid rgba(255,255,255,.3);color:#fff;background:transparent}
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:2rem;color:#9fb0c9;font-size:.9rem}
+  .hero-meta span{display:inline-flex;align-items:center;gap:.5rem}
+  .hero-meta [data-i]{color:var(--gold-2);font-size:1.1rem}
+
+  .anat{display:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:1.6rem;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 30px 80px rgba(0,0,0,.35);transform:rotate(-1.5deg)}
+  @media(min-width:1000px){.anat{display:block}}
+  .anat-top{display:flex;align-items:center;gap:.4rem;margin-bottom:1.1rem;color:#9fb0c9;font-size:.82rem}
+  .anat-top i{width:10px;height:10px;border-radius:50%;background:#ff6b6b}
+  .anat-top i:nth-child(2){background:#ffd166}.anat-top i:nth-child(3){background:#4ade80}
+  .anat-top span{margin-right:.5rem}
+  .anat-entry{font-family:'Amiri',serif;font-size:1.45rem;line-height:2.5;color:#fff;padding:1rem 1.2rem;background:rgba(8,17,31,.5);border-radius:14px;border:1px solid rgba(255,255,255,.08)}
+  .seg{--c:#d4b56a;background:color-mix(in srgb,var(--c) 20%,transparent);border-bottom:2px solid var(--c);padding:0 .3rem;border-radius:5px;transition:opacity .25s;cursor:default}
+  .anat-entry.dim .seg{opacity:.3}
+  .anat-entry.dim .seg.on{opacity:1}
+  .legend{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem .8rem;font-size:.85rem;color:#c3cfe0}
+  .legend li{display:flex;align-items:center;gap:.5rem;cursor:default}
+  .legend li::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--c)}
+  [data-k="a"]{--c:#e6c36a}[data-k="b"]{--c:#5eb7ff}[data-k="c"]{--c:#4ade80}[data-k="d"]{--c:#b794f6}[data-k="e"]{--c:#ff8fa3}[data-k="f"]{--c:#ffa94d}
+
+  /* stats */
+  .stats{max-width:1050px;margin:-4.5rem auto 0;position:relative;z-index:5;padding:0 1.25rem}
+  .stats-grid{display:grid;grid-template-columns:repeat(2,1fr);background:var(--card);border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line);overflow:hidden}
+  @media(min-width:800px){.stats-grid{grid-template-columns:repeat(4,1fr)}}
+  .stat{padding:1.7rem 1rem;text-align:center;border-bottom:1px solid var(--line);border-left:1px solid var(--line)}
+  @media(min-width:800px){.stat{border-bottom:0}.stat:last-child{border-left:0}}
+  .stat b{font-family:'Amiri',serif;font-size:2.8rem;color:var(--gold);display:block;line-height:1.1}
+  .stat span{color:var(--muted);font-size:.9rem}
+
+  /* layout */
+  .layout{max-width:1200px;margin:0 auto;padding:4rem 1.25rem 3rem;display:grid;gap:2.5rem}
+  @media(min-width:1024px){.layout{grid-template-columns:260px minmax(0,1fr)}}
+  .side{display:none}
+  @media(min-width:1024px){.side{display:block}}
+  .side-in{position:sticky;top:92px}
+  .toc-h{font-weight:700;color:var(--head);margin:0 0 .8rem;font-size:.95rem;display:flex;align-items:center;gap:.5rem}
+  .toc-h [data-i]{color:var(--gold)}
+  .toc{display:flex;flex-direction:column;gap:2px}
+  .toc a{display:flex;gap:.7rem;align-items:center;padding:.5rem .8rem;border-radius:10px;color:var(--muted);font-size:.9rem;border-right:3px solid transparent;transition:.2s}
+  .toc a .n{font-family:'Amiri',serif;color:var(--gold);width:1.1rem;text-align:center;font-weight:700}
+  .toc a:hover{color:var(--head);background:var(--tint)}
+  .toc a.active{color:var(--head);background:var(--gold-soft);border-right-color:var(--gold);font-weight:600}
+  .pbox{margin-top:1.4rem;padding:1rem 1.1rem;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+  .pbox div.row{display:flex;justify-content:space-between;margin-bottom:.5rem}
+  .pbox strong{color:var(--head)}
+  .bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-2));transition:width .2s}
+
+  /* sections */
+  .sec{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:2.6rem 2.4rem;margin-bottom:2rem;box-shadow:var(--shadow)}
+  @media(max-width:640px){.sec{padding:1.7rem 1.15rem;border-radius:18px}}
+  .sec-head{display:flex;align-items:center;gap:1.1rem;margin-bottom:1.7rem;padding-bottom:1.4rem;border-bottom:1px solid var(--line)}
+  .sec-num{flex:none;width:56px;height:56px;border-radius:15px;background:linear-gradient(135deg,var(--navy),var(--navy-2));color:var(--gold-2);display:grid;place-items:center;font-family:'Amiri',serif;font-size:1.7rem;font-weight:700;box-shadow:0 8px 20px rgba(14,28,51,.2)}
+  .sec-kicker{margin:0;color:var(--gold);font-size:.82rem;font-weight:600;letter-spacing:.02em}
+  .sec h2{margin:0;font-family:'Amiri',serif;font-size:clamp(1.6rem,3.2vw,2.15rem);color:var(--head);line-height:1.5;font-weight:700}
+  h3.sub{font-family:'Amiri',serif;font-size:1.5rem;color:var(--head);margin:2.1rem 0 .8rem;display:flex;align-items:center;gap:.65rem;font-weight:700;line-height:1.5}
+  h3.sub::before{content:"";width:5px;height:1.15em;background:var(--gold);border-radius:3px;flex:none}
+  .prose p{line-height:2.15;font-size:1.04rem;margin:0 0 1rem;text-align:justify}
+  .prose ul{list-style:none;padding:0;margin:.6rem 0 1rem}
+  .prose li{position:relative;padding-right:1.8rem;line-height:2.05;margin-bottom:.55rem}
+  .prose li::before{content:"";position:absolute;right:.25rem;top:.9rem;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+  .prose b,.prose strong{color:var(--head);font-weight:600}
+  .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+  .chip{padding:.3rem .95rem;border-radius:99px;background:var(--gold-soft);color:var(--head);font-size:.85rem;border:1px solid color-mix(in srgb,var(--gold) 25%,transparent)}
+
+  .callout{display:flex;gap:1rem;padding:1.2rem 1.4rem;border-radius:16px;background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent);margin:1.5rem 0;line-height:2;font-size:.98rem}
+  .callout [data-i]{flex:none;font-size:1.5rem;color:var(--gold);margin-top:.2rem;align-self:flex-start}
+  .qblock{position:relative;margin:1.6rem 0;padding:1.8rem 2.1rem;background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;border-radius:20px;font-family:'Amiri',serif;font-size:1.45rem;line-height:2.1;overflow:hidden}
+  .qblock::after{content:"”";position:absolute;left:1.2rem;top:-1.5rem;font-size:9rem;color:var(--gold-2);opacity:.2;font-family:'Amiri',serif}
+  .qblock cite{display:block;font-family:'IBM Plex Sans Arabic',sans-serif;font-style:normal;font-size:.82rem;color:var(--gold-2);margin-top:.5rem}
+
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px;margin:1.1rem 0}
+  table.t{width:100%;border-collapse:collapse;font-size:.95rem;min-width:560px}
+  .t th{background:var(--navy);color:#fff;padding:.9rem 1.1rem;text-align:right;font-weight:600;white-space:nowrap}
+  html.dark .t th{background:#16294a}
+  .t td{padding:.9rem 1.1rem;border-top:1px solid var(--line);vertical-align:top;line-height:1.9}
+  .t tbody tr:nth-child(even){background:var(--tint)}
+  .t td:first-child{font-weight:600;color:var(--head);white-space:nowrap}
+
+  .cards{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:1rem}
+  .fcard{padding:1.4rem;border:1px solid var(--line);border-radius:18px;background:var(--tint);transition:.25s}
+  .fcard:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:var(--shadow)}
+  .fcard .ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:var(--navy);color:var(--gold-2);margin-bottom:.9rem;font-size:1.3rem}
+  html.dark .fcard .ic{background:#16294a}
+  .fcard h4{font-weight:600;color:var(--head);margin:0 0 .35rem;font-size:1.05rem}
+  .fcard p{color:var(--muted);font-size:.93rem;line-height:1.95;margin:0}
+  .fcard .badge{display:inline-block;direction:ltr;font-weight:700;font-size:.8rem;padding:.2rem .7rem;border-radius:8px;background:var(--navy);color:var(--gold-2);margin-bottom:.7rem}
+  html.dark .fcard .badge{background:#16294a}
+  .fcard.wide{grid-column:1/-1}
+
+  .tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:1.1rem 0;padding:.35rem;background:var(--tint);border:1px solid var(--line);border-radius:14px;width:fit-content;max-width:100%}
+  .tab-btn{padding:.55rem 1.15rem;border-radius:10px;font-size:.9rem;color:var(--muted);cursor:pointer;transition:.2s;font-weight:500;background:transparent;border:0}
+  .tab-btn:hover{color:var(--head)}
+  .tab-btn[aria-selected="true"]{background:var(--navy);color:#fff;box-shadow:0 4px 14px rgba(14,28,51,.25)}
+  html.dark .tab-btn[aria-selected="true"]{background:var(--gold-2);color:#0e1c33}
+  .pane[hidden]{display:none}
+  .pane{animation:fade .45s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+  .tl{position:relative;padding-right:2.3rem;margin-top:1.2rem}
+  .tl::before{content:"";position:absolute;right:.55rem;top:.5rem;bottom:.5rem;width:2px;background:linear-gradient(var(--gold),transparent)}
+  .tl-i{position:relative;margin-bottom:1rem;padding:1.05rem 1.35rem;border:1px solid var(--line);border-radius:16px;background:var(--tint);transition:.25s}
+  .tl-i:hover{border-color:var(--gold);transform:translateX(-4px)}
+  .tl-i::before{content:"";position:absolute;right:calc(-1.7rem - 7px);top:1.3rem;width:14px;height:14px;border-radius:50%;background:var(--gold-2);border:3px solid var(--card);box-shadow:0 0 0 2px var(--gold)}
+  .tl-d{color:var(--gold);font-weight:700;font-size:.92rem;margin-bottom:.15rem}
+  .tl-i p{margin:0;line-height:2;font-size:.98rem}
+
+  .steps{margin-top:1.4rem}
+  .step{display:flex;gap:1.1rem;padding-bottom:1.5rem;position:relative}
+  .step:not(:last-child)::before{content:"";position:absolute;right:21px;top:48px;bottom:2px;width:2px;background:var(--line)}
+  .step .no{flex:none;width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--gold-2);display:grid;place-items:center;font-family:'Amiri',serif;font-size:1.3rem;font-weight:700;border:3px solid var(--card);box-shadow:0 0 0 2px var(--gold);position:relative;z-index:1}
+  .step h4{font-weight:600;color:var(--head);margin:0;font-size:1.05rem}
+  .step p{color:var(--muted);line-height:1.95;margin:.15rem 0 0;font-size:.96rem}
+
+  .duo{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:1rem}
+  .duo>div{border-radius:18px;padding:1.5rem}
+  .duo .a{background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#dbe4f2}
+  .duo .a h4{color:var(--gold-2)}
+  .duo .b{background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent)}
+  .duo h4{font-family:'Amiri',serif;font-size:1.5rem;margin:0 0 .4rem}
+  .duo p{margin:0;line-height:2;font-size:.96rem}
+  .note{font-size:.85rem;color:var(--muted);margin-top:.9rem}
+
+  .cite{padding:1.3rem 1.5rem;border-radius:16px;background:var(--tint);border:1.5px dashed var(--gold);line-height:2.2;font-size:1.12rem}
+  .cite.ar{font-family:'Amiri',serif;font-size:1.3rem}
+  .cite.en{direction:ltr;text-align:left}
+
+  .two{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .panel{border:1px solid var(--line);border-radius:18px;padding:1.5rem;background:var(--tint)}
+  .panel h3{font-family:'Amiri',serif;font-size:1.4rem;margin:0 0 .6rem;color:var(--head)}
+
+  .refs{list-style:none;padding:0;margin:0;counter-reset:r}
+  .refs li{counter-increment:r;position:relative;padding:.85rem 3rem .85rem 0;border-bottom:1px dashed var(--line);line-height:2.05;font-size:1.05rem}
+  .refs li:last-child{border-bottom:0}
+  .refs li::before{content:counter(r);position:absolute;right:0;top:.95rem;width:2rem;height:2rem;border-radius:9px;background:var(--gold-soft);color:var(--gold);font-weight:700;font-size:.85rem;display:grid;place-items:center}
+  .refs li.en{direction:ltr;text-align:left;padding:.85rem 0 .85rem 3rem;font-size:1rem}
+  .refs li.en::before{right:auto;left:0}
+  .refs b{color:var(--head)}
+
+  footer{background:linear-gradient(160deg,#08111f,#0f2342);color:#a9b7cc;margin-top:2rem}
+  .foot-in{max-width:1200px;margin:auto;padding:3.5rem 1.25rem 2rem;display:grid;gap:2.2rem}
+  @media(min-width:800px){.foot-in{grid-template-columns:1.4fr 1fr 1fr}}
+  footer h5{color:#fff;font-weight:600;margin:0 0 .9rem}
+  footer a{display:block;padding:.2rem 0;transition:.2s}
+  footer a:hover{color:var(--gold-2);transform:translateX(-3px)}
+  .foot-bot{border-top:1px solid rgba(255,255,255,.1);text-align:center;padding:1.2rem;font-size:.85rem}
+
+  .fab{position:fixed;left:1.25rem;bottom:1.25rem;z-index:40;width:46px;height:46px;border-radius:14px;background:var(--navy);color:var(--gold-2);display:grid;place-items:center;font-size:1.3rem;cursor:pointer;border:1px solid rgba(212,181,106,.4);box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s}
+  .fab.show{opacity:1;pointer-events:auto;transform:none}
+
+  .drawer{position:fixed;inset:0;z-index:70;visibility:hidden}
+  .drawer.open{visibility:visible}
+  .drawer .ov{position:absolute;inset:0;background:rgba(0,0,0,.55);opacity:0;transition:.3s}
+  .drawer.open .ov{opacity:1}
+  .drawer .pn{position:absolute;top:0;bottom:0;right:0;width:min(86vw,340px);background:var(--card);transform:translateX(100%);transition:.3s;padding:1.2rem;overflow:auto}
+  .drawer.open .pn{transform:none}
+  .drawer .close{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
+  .drawer .close button{background:var(--tint);border:1px solid var(--line);color:var(--head);width:38px;height:38px;border-radius:10px;font-size:1.1rem;cursor:pointer;display:grid;place-items:center}
+
+  .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .js .reveal.show{opacity:1;transform:none}
+
+  @media print{
+    .nav,.side,.fab,.drawer,.stats,#topbar,.anat,.hero-cta,.tabs{display:none!important}
+    body{background:#fff;color:#000}
+    .hero{background:#fff!important;color:#000;padding:1rem}
+    .hero *{color:#000!important;-webkit-text-fill-color:#000!important}
+    .hero::before{display:none}
+    .layout{display:block;padding:0}
+    .sec{box-shadow:none;border:0;padding:1rem 0}
+    .pane[hidden]{display:block!important}
+    .js .reveal{opacity:1;transform:none}
+    footer{display:none}
+  }
+</style>
+</head>
+<body>
+<div id="topbar"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a href="#top" class="brand"><span class="brand-mark">ب</span><span>الببليوغرافيا</span></a>
+    <nav class="nav-links">
+      <a href="#intro">المقدمة</a>
+      <a href="#concept">المفهوم</a>
+      <a href="#types">الأنواع</a>
+      <a href="#documentary">البحوث الوثائقية</a>
+      <a href="#digital">الببليوغرافيا الرقمية</a>
+      <a href="#refs">المراجع</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="تبديل المظهر"><span data-i="moon" id="themeIco"></span></button>
+      <button class="icon-btn only-mobile" id="menuBtn" aria-label="الفهرس"><span data-i="menu"></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-in">
+    <div>
+      <span class="eyebrow"><span data-i="book"></span> بحث في علم المكتبات والمعلومات</span>
+      <h1>الببليوغرافيا<em>وببليوغرافيا البحوث الوثائقية</em></h1>
+      <p class="lead">دراسة في المفهوم والنشأة والأنواع ومناهج الإعداد، وفي دور القائمة الببليوغرافية بوصفها ركنًا أساسيًا في البحث الوثائقي وتوثيق المصادر.</p>
+      <div class="hero-cta">
+        <a href="#intro" class="btn btn-gold"><span data-i="arrow-down"></span> ابدأ القراءة</a>
+        <a href="#refs" class="btn btn-ghost">قائمة المراجع</a>
+      </div>
+      <div class="hero-meta">
+        <span><span data-i="clock"></span> <b id="readTime">—</b> دقائق قراءة</span>
+        <span><span data-i="file"></span> بحث أكاديمي باللغة العربية</span>
+      </div>
+    </div>
+
+    <div class="anat" aria-hidden="true">
+      <div class="anat-top"><i></i><i></i><i></i><span>تشريح المدخل الببليوغرافي</span></div>
+      <p class="anat-entry" id="anatEntry" style="margin:0">
+        <span class="seg" data-k="a">ابن النديم، محمد بن إسحاق.</span>
+        <span class="seg" data-k="b">الفهرست.</span>
+        <span class="seg" data-k="c">تحقيق: إبراهيم رمضان.</span>
+        <span class="seg" data-k="d">ط2.</span>
+        <span class="seg" data-k="e">بيروت: دار المعرفة،</span>
+        <span class="seg" data-k="f">1997م.</span>
+      </p>
+      <ul class="legend">
+        <li data-k="a">المؤلف</li><li data-k="b">العنوان</li><li data-k="c">المحقق</li>
+        <li data-k="d">الطبعة</li><li data-k="e">مكان النشر والناشر</li><li data-k="f">سنة النشر</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stats-grid">
+    <div class="stat"><b data-count="8">0</b><span>محاور رئيسة</span></div>
+    <div class="stat"><b data-count="8">0</b><span>محطات تاريخية</span></div>
+    <div class="stat"><b data-count="4">0</b><span>معايير لتصنيف الأنواع</span></div>
+    <div class="stat"><b data-count="3">0</b><span>مستويات للمصادر</span></div>
+  </div>
+</div>
+
+<!-- LAYOUT -->
+<div class="layout">
+  <aside class="side">
+    <div class="side-in">
+      <p class="toc-h"><span data-i="list"></span> فهرس البحث</p>
+      <nav class="toc" id="toc"></nav>
+      <div class="pbox">
+        <div class="row"><span>تقدّم القراءة</span><strong id="pct">0%</strong></div>
+        <div class="bar"><i id="pbar"></i></div>
+      </div>
+    </div>
+  </aside>
+
+  <main id="article">
+
+    <section id="abstract" data-toc="ملخص البحث" data-num="" class="sec reveal">
+      <div class="sec-head"><div class="sec-num"><span data-i="file"></span></div><div><p class="sec-kicker">نظرة عامة</p><h2>ملخص البحث</h2></div></div>
+      <div class="prose">
+        <p>يتناول هذا البحث الببليوغرافيا بوصفها علمًا يُعنى بحصر الإنتاج الفكري ووصفه وتنظيمه، ويبيّن مفهومها وجذورها التاريخية في الحضارتين العربية الإسلامية والغربية، ثم يستعرض أنواعها وتصنيفاتها. ويخصص محورًا لببليوغرافيا البحوث الوثائقية، أي القائمة التي يختم بها الباحث عمله ليوثّق المصادر التي اعتمد عليها، ثم يعرض خطوات إعدادها، وأثر التقنيات الرقمية في هذا المجال.</p>
+      </div>
+      <div class="chips"><span class="chip">الببليوغرافيا</span><span class="chip">البحث الوثائقي</span><span class="chip">التوثيق</span><span class="chip">المصادر والمراجع</span><span class="chip">الفهرسة</span></div>
+    </section>
+
+    <section id="intro" data-toc="المقدمة" data-num="1" class="sec reveal">
+      <div class="sec-head"><div class="sec-num">1</div><div><p class="sec-kicker">المحور الأول</p><h2>المقدمة</h2></div></div>
+      <div class="prose">
+        <p>لا يقوم بحث علمي رصين دون الاستناد إلى مصادر موثوقة، ولا تكتمل الثقة بالبحث ما لم تُعرض هذه المصادر عرضًا منظمًا يتيح للقارئ الرجوع إليها والتحقق منها. ومن هنا برزت الببليوغرافيا باعتبارها الأداة التي تضبط الإنتاج الفكري، وتصل الباحث بمصادره، وتحفظ الحقوق الفكرية لأصحابها.</p>
+        <p>وتزداد أهمية الببليوغرافيا في البحوث الوثائقية، وهي البحوث التي تعتمد في الأساس على الوثائق والمصادر المكتوبة والمسجلة، بحيث تصبح قائمة المصادر جزءًا من البنية المنهجية للبحث وليست ملحقًا شكليًا.</p>
+      </div>
+      <h3 class="sub">أهداف البحث</h3>
+      <div class="prose"><ul>
+        <li>تحديد مفهوم الببليوغرافيا وبيان حدودها واختلافها عن المصطلحات المجاورة.</li>
+        <li>تتبع تطورها التاريخي وأبرز أعلامها وأعمالها عربيًا وعالميًا.</li>
+        <li>تصنيف أنواعها وفق معايير متعددة.</li>
+        <li>توضيح كيفية إعداد ببليوغرافيا البحث الوثائقي وتوثيق مصادره.</li>
+      </ul></div>
+    </section>
+
+    <section id="concept" data-toc="مفهوم الببليوغرافيا" data-num="2" class="sec reveal">
+      <div class="sec-head"><div class="sec-num">2</div><div><p class="sec-kicker">المحور الثاني</p><h2>مفهوم الببليوغرافيا</h2></div></div>
+      <h3 class="sub" style="margin-top:0">أولًا: التعريف اللغوي</h3>
+      <div class="prose"><p>كلمة <b>«ببليوغرافيا» (Bibliography)</b> منقولة عن اليونانية، وهي مركبة من لفظين: <span class="ltr">biblion</span> بمعنى «كتاب»، و<span class="ltr">graphein</span> بمعنى «كتابة»، فمعناها الحرفي «كتابة الكتب» أو «وصف الكتب». وقد استُعمل في العربية مقابلها مصطلحات عدة، منها: «علم الكتب»، و«الفهرسة»، و«علم الفهارس»، و«ثبت المراجع»، و«كشّاف المصادر»، وإن كان الشائع اليوم هو اللفظ المعرّب «ببليوغرافيا».</p></div>
+
+      <h3 class="sub">ثانيًا: التعريف الاصطلاحي</h3>
+      <div class="prose">
+        <p>للببليوغرافيا في الاصطلاح معنيان رئيسان:</p>
+        <ul>
+          <li><b>المعنى الأول (القائمة):</b> قائمة منظمة بالمواد المكتوبة أو المسجلة، تُرتب بحسب نظام معين (هجائي أو موضوعي أو زمني)، وتتضمن بيانات وصفية تكفي لتعريف كل مادة وتمييزها.</li>
+          <li><b>المعنى الثاني (العلم):</b> الدراسة المنهجية للكتب والوثائق من حيث وصفها المادي والفكري، وتاريخ نشرها وإنتاجها، وطرق حصرها وضبطها.</li>
+        </ul>
+      </div>
+      <div class="qblock">«الببليوغرافيا هي فن حصر الكتب ووصفها وتنظيمها بما يسهّل على الباحث الوصول إلى المعلومة المطلوبة».<cite>— صياغة تلخيصية لتعريفات الببليوغرافيين</cite></div>
+
+      <h3 class="sub">ثالثًا: التمييز بين مصطلحات متقاربة</h3>
+      <div class="table-wrap"><table class="t">
+        <thead><tr><th>المصطلح</th><th>المقصود به</th><th>مجال الاستعمال</th></tr></thead>
+        <tbody>
+          <tr><td>الببليوغرافيا</td><td>قائمة وصفية منظمة بالمصادر أو دراسة علمية لها، ولا تقتصر على مقتنيات مكتبة بعينها.</td><td>البحث العلمي، والتوثيق، وحصر الإنتاج الفكري</td></tr>
+          <tr><td>الفهرس</td><td>قائمة بمقتنيات مكتبة أو مجموعة محددة، مع بيان أماكن وجودها.</td><td>المكتبات ومراكز المعلومات</td></tr>
+          <tr><td>قائمة المراجع</td><td>المصادر التي استشهد بها الباحث فعلًا في بحثه.</td><td>نهاية الأبحاث والرسائل</td></tr>
+          <tr><td>الكشّاف</td><td>أداة ترشد إلى مواضع الأسماء والموضوعات داخل مصدر أو مجموعة مصادر.</td><td>الدوريات والموسوعات والكتب</td></tr>
+          <tr><td>التوثيق</td><td>عملية نسبة المعلومة إلى مصدرها داخل المتن أو الهوامش.</td><td>المنهجية العلمية</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3 class="sub">رابعًا: وظائف الببليوغرافيا</h3>
+      <div class="cards">
+        <div class="fcard"><div class="ic" data-i="search"></div><h4>الإرشاد</h4><p>تدلّ الباحث على ما كُتب في موضوعه.</p></div>
+        <div class="fcard"><div class="ic" data-i="archive"></div><h4>الحصر والضبط</h4><p>تسجّل الإنتاج الفكري وتضبط بياناته.</p></div>
+        <div class="fcard"><div class="ic" data-i="shield"></div><h4>التوثيق</h4><p>تمنح البحث مصداقية وقابلية للتحقق.</p></div>
+        <div class="fcard"><div class="ic" data-i="scale"></div><h4>الأمانة العلمية</h4><p>تحفظ حقوق المؤلفين وتمنع الانتحال.</p></div>
+        <div class="fcard"><div class="ic" data-i="compass"></div><h4>الاختيار</h4><p>تساعد في الانتقاء والتقويم بين المصادر.</p></div>
+        <div class="fcard"><div class="ic" data-i="target"></div><h4>كشف الفجوات</h4><p>تُظهر مواضع النقص في الدراسات السابقة.</p></div>
+      </div>
+    </section>
+
+    <section id="history" data-toc="النشأة والتطور" data-num="3" class="sec reveal">
+      <div class="sec-head"><div class="sec-num">3</div><div><p class="sec-kicker">المحور الثالث</p><h2>النشأة والتطور التاريخي</h2></div></div>
+      <div class="prose"><p>ارتبطت الببليوغرافيا بنشأة الكتابة وتجميع الكتب؛ إذ اقتضى تراكم المخطوطات في الخزائن والمكتبات تنظيمها وحصرها. وفيما يلي أبرز المحطات:</p></div>
+      <div class="tl">
+        <div class="tl-i"><div class="tl-d">القرن الثالث ق.م</div><p>أعدّ كاليماخوس القورينائي في مكتبة الإسكندرية قائمة «بيناكس» (Pinakes)، وتُعد من أقدم المحاولات المعروفة لحصر الكتب وترتيبها.</p></div>
+        <div class="tl-i"><div class="tl-d">القرن الرابع الهجري (العاشر الميلادي)</div><p>ألّف ابن النديم «الفهرست» (نحو 377هـ)، وهو سجل شامل لما صُنّف بالعربية وما تُرجم إليها من علوم وآداب، وعُدّ أصلًا للببليوغرافيا العربية.</p></div>
+        <div class="tl-i"><div class="tl-d">القرن الحادي عشر الهجري (السابع عشر الميلادي)</div><p>صنّف حاجي خليفة (ت 1067هـ) «كشف الظنون عن أسامي الكتب والفنون» مرتبًا هجائيًا بأسماء الكتب مع التعريف بالعلوم وبمؤلفاتها.</p></div>
+        <div class="tl-i"><div class="tl-d">1494 – 1545م</div><p>ظهرت في أوروبا أعمال مثل «ثبت الكتّاب الكنسيين» ليوهانس تريثيميوس (1494م)، ثم «المكتبة العالمية» (Bibliotheca Universalis) لكونراد غسنر (1545م)، وتُعد أول محاولة كبرى لحصر المطبوع الأوروبي.</p></div>
+        <div class="tl-i"><div class="tl-d">1627م</div><p>نشر غابرييل نوديه كتابه عن تكوين المكتبات وتنظيمها، وأسهم في إرساء الفكر الفهرسي الحديث.</p></div>
+        <div class="tl-i"><div class="tl-d">القرنان التاسع عشر والعشرون</div><p>ظهرت الببليوغرافيات الوطنية، وأعمال المستشرقين والعرب المحدثين، ومنها: «تاريخ الأدب العربي» لبروكلمان، و«تاريخ التراث العربي» لفؤاد سزكين، و«معجم المطبوعات العربية والمعربة» ليوسف إليان سركيس، و«الأعلام» للزركلي، و«معجم المؤلفين» لعمر رضا كحالة.</p></div>
+        <div class="tl-i"><div class="tl-d">1934م</div><p>أصدر البلجيكي بول أوتليه «مصنف التوثيق» (Traité de documentation) ووضع أسس علم التوثيق، ممهّدًا للانتقال من الكتاب إلى الوثيقة بمفهومها الأوسع.</p></div>
+        <div class="tl-i"><div class="tl-d">من ستينيات القرن العشرين</div><p>دخول الحاسوب إلى الضبط الببليوغرافي، وظهور نظام الفهرسة المقروءة آليًا (MARC)، ثم قواعد البيانات والفهارس المتاحة على الشبكة.</p></div>
+      </div>
+    </section>
+
+    <section id="types" data-toc="أنواع الببليوغرافيات" data-num="4" class="sec reveal">
+      <div class="sec-head"><div class="sec-num">4</div><div><p class="sec-kicker">المحور الرابع</p><h2>أنواع الببليوغرافيات</h2></div></div>
+      <div class="prose"><p>تتعدد تصنيفات الببليوغرافيا بتعدد المعايير المعتمدة، وأشهرها ما يلي:</p></div>
+      <div class="tabs" role="tablist">
+        <button class="tab-btn" role="tab" aria-selected="true" aria-controls="t-func">بحسب الوظيفة</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="t-scope">بحسب النطاق</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="t-time">بحسب الزمن</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="t-form">بحسب الشكل والمادة</button>
+      </div>
+      <div class="pane" id="t-func"><div class="cards">
+        <div class="fcard"><h4>الببليوغرافيا العددية (الحصرية)</h4><p>تُعنى بحصر المصادر وتسجيلها وترتيبها دون التوسع في وصفها المادي؛ وهي النمط الأكثر شيوعًا في قوائم المراجع.</p></div>
+        <div class="fcard"><h4>الببليوغرافيا التحليلية (المادية)</h4><p>تدرس الكتاب بوصفه شيئًا ماديًا: الورق، والطباعة، والتجليد، وكيفية إنتاجه؛ ومن أعلامها والتر غريغ وفريدسون بوورز.</p></div>
+        <div class="fcard"><h4>الببليوغرافيا الوصفية</h4><p>تصف كل مادة وصفًا دقيقًا يشمل العنوان والمؤلف والنشر والطبعة والصفحات والخصائص الشكلية.</p></div>
+        <div class="fcard"><h4>الببليوغرافيا النقدية والنصية</h4><p>تعنى بتتبع تاريخ النص وطبعاته ونسخه وتحقيق نسبته، وتفيد في تحقيق المخطوطات.</p></div>
+        <div class="fcard wide"><h4>الببليوغرافيا المشروحة (المُعلَّقة)</h4><p>يُرفق بكل مدخل فيها شرح موجز يلخص المحتوى ويقيّم قيمته العلمية، وتُطلب كثيرًا في مقررات مناهج البحث.</p></div>
+      </div></div>
+      <div class="pane" id="t-scope" hidden><div class="cards">
+        <div class="fcard"><h4>الببليوغرافيا العالمية (الشاملة)</h4><p>تحصر الإنتاج الفكري لجميع الأمم واللغات والموضوعات، وهي هدف يصعب تحقيقه كاملًا.</p></div>
+        <div class="fcard"><h4>الببليوغرافيا الوطنية</h4><p>تسجّل ما يُنشر في بلد معين أو بلغته، وغالبًا ما تُعدّها المكتبات الوطنية استنادًا إلى نظام الإيداع القانوني.</p></div>
+        <div class="fcard"><h4>الببليوغرافيا الموضوعية</h4><p>تقتصر على موضوع أو علم معين، كببليوغرافيا الفقه أو التاريخ أو الذكاء الاصطناعي.</p></div>
+        <div class="fcard"><h4>ببليوغرافيا الأشخاص (المؤلفين)</h4><p>تحصر مؤلفات شخص واحد وما كُتب عنه، كأعمال أديب أو عالم.</p></div>
+        <div class="fcard wide"><h4>ببليوغرافيا الببليوغرافيات</h4><p>تحصر الببليوغرافيات نفسها، وتُعد مدخلًا للباحث ليعرف ما أُعدّ سابقًا في تخصصه.</p></div>
+      </div></div>
+      <div class="pane" id="t-time" hidden><div class="cards">
+        <div class="fcard"><h4>الببليوغرافيا الراجعة (الاسترجاعية)</h4><p>تغطي فترة زمنية مضت وانتهت، كالإنتاج الفكري في القرن العشرين.</p></div>
+        <div class="fcard"><h4>الببليوغرافيا الجارية</h4><p>تصدر بصفة دورية (أسبوعية أو شهرية أو سنوية) لتسجيل ما يُنشر حديثًا أولًا بأول.</p></div>
+      </div></div>
+      <div class="pane" id="t-form" hidden><div class="cards">
+        <div class="fcard"><h4>ببليوغرافيا المطبوعات</h4><p>الكتب والدوريات والتقارير والمطويات.</p></div>
+        <div class="fcard"><h4>ببليوغرافيا المخطوطات</h4><p>تصف النسخ الخطية وأماكن وجودها وتواريخ نسخها.</p></div>
+        <div class="fcard"><h4>ببليوغرافيا الرسائل الجامعية</h4><p>تحصر أطروحات الماجستير والدكتوراه في جامعة أو تخصص.</p></div>
+        <div class="fcard"><h4>الببليوغرافيا الإلكترونية والسمعية البصرية</h4><p>المصادر الرقمية، والتسجيلات، والأفلام، وقواعد البيانات والمواقع.</p></div>
+      </div></div>
+    </section>
+
+    <section id="documentary" data-toc="ببليوغرافيا البحوث الوثائقية" data-num="5" class="sec reveal">
+      <div class="sec-head"><div class="sec-num">5</div><div><p class="sec-kicker">المحور الخامس</p><h2>ببليوغرافيا البحوث الوثائقية</h2></div></div>
+      <h3 class="sub" style="margin-top:0">أولًا: ماهية البحث الوثائقي</h3>
+      <div class="prose">
+        <p>البحث الوثائقي (المكتبي) هو البحث الذي يعتمد الباحث فيه على جمع المعلومات من الوثائق والمصادر المكتوبة والمسجلة، وتحليلها ونقدها وتركيبها، للوصول إلى نتائج علمية، دون أن يكون عمادُه التجربة المخبرية أو الاستبيان الميداني. ويشمل ذلك البحوث التاريخية والأدبية والقانونية والشرعية ودراسات المحتوى وكثيرًا من الدراسات الاجتماعية.</p>
+        <p>وعليه فإن <b>ببليوغرافيا البحث الوثائقي</b> هي القائمة المنظمة بالمصادر والمراجع التي رجع إليها الباحث أو استشهد بها، وفق نمط توثيقي محدد، وتتضمن البيانات الكافية لتعريف كل مصدر والوصول إليه.</p>
+      </div>
+
+      <h3 class="sub">ثانيًا: مصادر البحث الوثائقي</h3>
+      <div class="table-wrap"><table class="t">
+        <thead><tr><th>المستوى</th><th>خصائصه</th><th>أمثلة</th></tr></thead>
+        <tbody>
+          <tr><td>المصادر الأولية</td><td>وثائق أصلية صادرة عن الحدث أو الشخص مباشرة، دون وسيط تفسيري.</td><td>المخطوطات، المراسلات، المعاهدات، المحاضر، الوثائق الرسمية، المذكرات، الإحصاءات الأصلية</td></tr>
+          <tr><td>المصادر الثانوية</td><td>تحليل أو شرح أو تلخيص لمصادر أولية.</td><td>الكتب الأكاديمية، المقالات المحكّمة، الرسائل الجامعية، التقارير التحليلية</td></tr>
+          <tr><td>المصادر الثالثية</td><td>أدوات تجمع وتنظّم المصادر الأخرى وترشد إليها.</td><td>الموسوعات، الكشافات، الببليوغرافيات، المستخلصات، أدلة الأدلة</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3 class="sub">ثالثًا: أهمية الببليوغرافيا في البحث الوثائقي</h3>
+      <div class="prose"><ul>
+        <li><b>في مرحلة التخطيط:</b> يستعين الباحث بالببليوغرافيات المتخصصة لتحديد مشكلة البحث ومعرفة الدراسات السابقة.</li>
+        <li><b>في مرحلة الجمع:</b> تدله على أماكن وجود الوثائق والمصادر ومظانّها.</li>
+        <li><b>في مرحلة النقد:</b> تتيح مقارنة الطبعات والنسخ وتتبع أصالة النصوص.</li>
+        <li><b>في مرحلة الكتابة:</b> تُوثّق قائمة المراجع كل معلومة وتبرهن على أمانة الباحث ودقته.</li>
+        <li><b>بعد النشر:</b> تُمكّن القارئ والباحثين اللاحقين من البناء على العمل والتحقق منه.</li>
+      </ul></div>
+
+      <h3 class="sub">رابعًا: الفرق بين المصادر والمراجع</h3>
+      <div class="duo">
+        <div class="a"><h4>المصادر</h4><p>الكتب الأصلية القديمة أو الأساسية التي تُستقى منها المعلومة مباشرة، وتتصل اتصالًا مباشرًا بموضوع البحث أو بالفترة المدروسة.</p></div>
+        <div class="b"><h4 style="color:var(--head)">المراجع</h4><p>الدراسات الحديثة التي تنقل عن المصادر أو تحللها وتعلّق عليها، يُرجع إليها للتوسع أو المقارنة أو الاستئناس.</p></div>
+      </div>
+      <p class="note">ملاحظة: يجمع كثير من الباحثين اليوم بينهما في قائمة واحدة، ويفضّل بعض الأقسام العلمية الفصل بينهما وفق ما يقرره دليل الكلية أو المجلة.</p>
+    </section>
+
+    <section id="steps" data-toc="خطوات الإعداد" data-num="6" class="sec reveal">
+      <div class="sec-head"><div class="sec-num">6</div><div><p class="sec-kicker">المحور السادس</p><h2>خطوات إعداد ببليوغرافيا البحث الوثائقي</h2></div></div>
+      <div class="steps">
+        <div class="step"><div class="no">1</div><div><h4>تحديد الموضوع والنطاق</h4><p>تحديد الحدود الموضوعية والزمنية واللغوية والجغرافية لما سيُحصر.</p></div></div>
+        <div class="step"><div class="no">2</div><div><h4>تحديد أدوات البحث</h4><p>الفهارس، والكشافات، وقواعد البيانات، والببليوغرافيات المتخصصة، والمكتبات الرقمية.</p></div></div>
+        <div class="step"><div class="no">3</div><div><h4>جمع المواد وتسجيل بياناتها</h4><p>تدوين البيانات كاملة لحظة الاطلاع (بطاقات ورقية أو برامج إدارة المراجع).</p></div></div>
+        <div class="step"><div class="no">4</div><div><h4>الفحص والتقويم</h4><p>التحقق من موثوقية المصدر وحداثته وعلاقته بالموضوع، وتقديم الأصيل على الفرعي.</p></div></div>
+        <div class="step"><div class="no">5</div><div><h4>اختيار نمط التوثيق</h4><p>الالتزام بنمط واحد ثابت (APA أو MLA أو شيكاغو أو النمط الذي تعتمده الجهة).</p></div></div>
+        <div class="step"><div class="no">6</div><div><h4>الترتيب</h4><p>الغالب الترتيب الهجائي بحسب اسم الشهرة أو العنوان، وقد يكون موضوعيًا أو زمنيًا أو بحسب نوع المصدر.</p></div></div>
+        <div class="step"><div class="no">7</div><div><h4>المراجعة النهائية</h4><p>مطابقة الاستشهادات الواردة في المتن بالقائمة، والتأكد من اكتمال البيانات وسلامة الروابط.</p></div></div>
+      </div>
+
+      <h3 class="sub">البيانات الأساسية للمدخل الببليوغرافي</h3>
+      <div class="table-wrap"><table class="t">
+        <thead><tr><th>نوع المصدر</th><th>البيانات المطلوبة</th></tr></thead>
+        <tbody>
+          <tr><td>كتاب</td><td>المؤلف، العنوان، المحقق/المترجم (إن وُجد)، رقم الطبعة، مكان النشر، الناشر، سنة النشر</td></tr>
+          <tr><td>مقال في دورية</td><td>المؤلف، عنوان المقال، اسم الدورية، المجلد، العدد، السنة، أرقام الصفحات، المعرّف الرقمي DOI</td></tr>
+          <tr><td>رسالة جامعية</td><td>المؤلف، العنوان، نوع الرسالة (ماجستير/دكتوراه)، الجامعة، الكلية، السنة</td></tr>
+          <tr><td>موقع إلكتروني</td><td>المؤلف أو الجهة، عنوان الصفحة، اسم الموقع، تاريخ النشر، الرابط، تاريخ الاطلاع</td></tr>
+          <tr><td>وثيقة أرشيفية</td><td>عنوان الوثيقة أو وصفها، تاريخها، اسم الأرشيف أو المؤسسة، رقم الحفظ أو الملف</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="digital" data-toc="الببليوغرافيا الرقمية" data-num="7" class="sec reveal">
+      <div class="sec-head"><div class="sec-num">7</div><div><p class="sec-kicker">المحور السابع</p><h2>الببليوغرافيا في البيئة الرقمية</h2></div></div>
+      <div class="prose"><p>غيّرت التقنيات الرقمية طرائق إعداد الببليوغرافيات واستخدامها، ومن أبرز مظاهر ذلك:</p></div>
+      <div class="cards">
+        <div class="fcard"><div class="ic" data-i="hash"></div><h4>المعرّفات الدائمة</h4><p>مثل ISBN للكتب، وISSN للدوريات، وDOI للمقالات، مما يسهّل التعرف الدقيق على المصدر.</p></div>
+        <div class="fcard"><div class="ic" data-i="tag"></div><h4>معايير الوصف</h4><p>كـ MARC وDublin Core، وقواعد الفهرسة مثل RDA، لتبادل البيانات بين المؤسسات.</p></div>
+        <div class="fcard"><div class="ic" data-i="database"></div><h4>قواعد البيانات والفهارس الموحدة</h4><p>مثل WorldCat والمكتبات الرقمية ومحركات البحث الأكاديمية.</p></div>
+        <div class="fcard"><div class="ic" data-i="library"></div><h4>برامج إدارة المراجع</h4><p>مثل Zotero وMendeley وEndNote، التي تجمع المراجع وتنسّقها آليًا بأنماط التوثيق المختلفة.</p></div>
+        <div class="fcard wide"><div class="ic" data-i="alert"></div><h4>تحديات جديدة</h4><p>زوال الروابط، وتعدد النسخ، وصعوبة الحكم على مصداقية المحتوى الرقمي، وحاجة الباحث لتسجيل تاريخ الاطلاع.</p></div>
+      </div>
+      <div class="callout"><span data-i="bulb"></span><div><b>تنبيه منهجي:</b> برامج التوثيق الآلي تختصر الجهد لكنها لا تعفي الباحث من مراجعة المخرجات؛ فكثيرًا ما تحتوي البيانات المستوردة على أخطاء في الأسماء العربية وترتيبها.</div></div>
+    </section>
+
+    <section id="conclusion" data-toc="الخاتمة والتوصيات" data-num="8" class="sec reveal">
+      <div class="sec-head"><div class="sec-num">8</div><div><p class="sec-kicker">المحور الثامن</p><h2>الخاتمة والتوصيات</h2></div></div>
+      <div class="prose"><p>تبيّن من هذا البحث أن الببليوغرافيا علم عريق ارتبط بتنظيم المعرفة منذ العصور القديمة، وبلغ في التراث العربي مكانة رفيعة مع «الفهرست» و«كشف الظنون»، ثم تطور في العصر الحديث إلى منظومة متكاملة من المعايير والأدوات الرقمية. وتبيّن أن ببليوغرافيا البحث الوثائقي ليست ثبتًا شكليًا في آخر البحث، وإنما هي امتداد لمنهج الباحث وأمانته ودليل على سعة اطلاعه.</p></div>
+      <div class="two" style="margin-top:1.5rem">
+        <div class="panel prose"><h3>أبرز النتائج</h3><ul>
+          <li>للببليوغرافيا معنيان: القائمة المنظمة، والعلم الذي يدرس الكتب والوثائق.</li>
+          <li>تتنوع الببليوغرافيات بحسب الوظيفة والنطاق والزمن والشكل، ولكل نوع غاية.</li>
+          <li>تقوم ببليوغرافيا البحث الوثائقي على التمييز بين المصادر الأولية والثانوية والثالثية.</li>
+          <li>الاتساق في تطبيق نمط التوثيق أهم من اختيار نمط بعينه.</li>
+          <li>الأدوات الرقمية تيسّر العمل لكنها تحتاج إلى مراجعة بشرية دقيقة.</li>
+        </ul></div>
+        <div class="panel prose"><h3>التوصيات</h3><ul>
+          <li>تدريب الطلبة مبكرًا على إدارة المراجع وأنماط التوثيق.</li>
+          <li>تدوين بيانات المصدر كاملة عند الاطلاع عليه، لا بعد الانتهاء من الكتابة.</li>
+          <li>توحيد دليل التوثيق داخل المؤسسة الأكاديمية الواحدة.</li>
+          <li>دعم إعداد ببليوغرافيات عربية متخصصة ومحدّثة، وإتاحتها رقميًا.</li>
+        </ul></div>
+      </div>
+    </section>
+
+    <section id="refs" data-toc="قائمة المراجع" data-num="" class="sec reveal">
+      <div class="sec-head"><div class="sec-num"><span data-i="library"></span></div><div><p class="sec-kicker">التوثيق</p><h2>قائمة المراجع</h2></div></div>
+      <p class="note" style="margin-top:0">رُتبت هجائيًا. وقد ذُكرت الأعمال الأساسية لأغراض الدلالة، ويلزم الرجوع إلى الطبعة التي يعتمدها الباحث عند التوثيق الفعلي.</p>
+      <ol class="refs">
+        <li>ابن النديم، محمد بن إسحاق. <b>الفهرست</b>. (عدة طبعات ونشرات محققة).</li>
+        <li>بروكلمان، كارل. <b>تاريخ الأدب العربي</b>. (ترجمة عربية، عدة طبعات).</li>
+        <li>حاجي خليفة، مصطفى بن عبد الله. <b>كشف الظنون عن أسامي الكتب والفنون</b>. (عدة طبعات).</li>
+        <li>الزركلي، خير الدين. <b>الأعلام: قاموس تراجم لأشهر الرجال والنساء من العرب والمستعربين والمستشرقين</b>. بيروت: دار العلم للملايين.</li>
+        <li>سركيس، يوسف إليان. <b>معجم المطبوعات العربية والمعربة</b>. القاهرة، 1928م.</li>
+        <li>سزكين، فؤاد. <b>تاريخ التراث العربي</b>. (ترجمة عربية، عدة أجزاء).</li>
+        <li>كحالة، عمر رضا. <b>معجم المؤلفين: تراجم مصنفي الكتب العربية</b>. بيروت: مؤسسة الرسالة.</li>
+        <li class="en">Bowers, F. (1949). <i>Principles of Bibliographical Description</i>. Princeton University Press.</li>
+        <li class="en">Otlet, P. (1934). <i>Traité de documentation: Le livre sur le livre</i>. Brussels: Editiones Mundaneum.</li>
+        <li class="en">American Psychological Association. (2020). <i>Publication Manual of the American Psychological Association</i> (7th ed.).</li>
+        <li class="en">Modern Language Association. (2021). <i>MLA Handbook</i> (9th ed.).</li>
+        <li class="en">University of Chicago Press. (2017). <i>The Chicago Manual of Style</i> (17th ed.).</li>
+      </ol>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="foot-in">
+    <div>
+      <div class="brand" style="color:#fff;margin-bottom:.8rem"><span class="brand-mark">ب</span><span>الببليوغرافيا</span></div>
+      <p style="line-height:2;max-width:26rem;margin:0">بحث أكاديمي تعريفي في الببليوغرافيا وببليوغرافيا البحوث الوثائقية، يُنصح بالرجوع إلى المراجع الأصلية عند الاقتباس.</p>
+    </div>
+    <div><h5>المحاور</h5><a href="#concept">مفهوم الببليوغرافيا</a><a href="#history">النشأة والتطور</a><a href="#types">الأنواع</a><a href="#documentary">البحوث الوثائقية</a></div>
+    <div><h5>المزيد</h5><a href="#steps">خطوات الإعداد</a><a href="#digital">الببليوغرافيا الرقمية</a><a href="#conclusion">الخاتمة والتوصيات</a><a href="#refs">قائمة المراجع</a></div>
+  </div>
+  <div class="foot-bot">جميع الحقوق محفوظة © <span id="yr"></span></div>
+</footer>
+
+<button class="fab" id="fab" aria-label="العودة للأعلى"><span data-i="arrow-up"></span></button>
+
+<div class="drawer" id="drawer">
+  <div class="ov" id="ov"></div>
+  <div class="pn">
+    <div class="close"><p class="toc-h" style="margin:0"><span data-i="list"></span> فهرس البحث</p><button id="closeBtn" aria-label="إغلاق"><span data-i="x"></span></button></div>
+    <nav class="toc" id="toc2"></nav>
+  </div>
+</div>
+
+<script>
+  const P = {
+    moon:`<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>`,
+    sun:`<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>`,
+    printer:`<path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/>`,
+    menu:`<path d="M4 6h16M4 12h16M4 18h16"/>`,
+    x:`<path d="M18 6 6 18M6 6l12 12"/>`,
+    book:`<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>`,
+    clock:`<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>`,
+    file:`<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M10 9H8M16 13H8M16 17H8"/>`,
+    list:`<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>`,
+    'arrow-down':`<path d="M12 5v14m7-7-7 7-7-7"/>`,
+    'arrow-up':`<path d="m5 12 7-7 7 7M12 19V5"/>`,
+    search:`<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>`,
+    archive:`<rect x="2" y="3" width="20" height="5" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8M10 12h4"/>`,
+    shield:`<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>`,
+    scale:`<path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10M12 3v18M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/>`,
+    compass:`<circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z"/>`,
+    target:`<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>`,
+    hash:`<path d="M4 9h16M4 15h16M10 3 8 21M16 3l-2 18"/>`,
+    tag:`<path d="M12.59 2.59A2 2 0 0 0 11.17 2H4a2 2 0 0 0-2 2v7.17a2 2 0 0 0 .59 1.42l8.7 8.7a2.4 2.4 0 0 0 3.42 0l6.58-6.58a2.4 2.4 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5"/>`,
+    database:`<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/>`,
+    library:`<path d="m16 6 4 14M12 6v14M8 8v12M4 4v16"/>`,
+    alert:`<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4M12 17h.01"/>`,
+    bulb:`<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/>`
+  };
+  const svg = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n] || ''}</svg>`;
+  const $ = s => document.querySelector(s);
+  const $$ = s => [...document.querySelectorAll(s)];
+  $$('[data-i]').forEach(e => e.innerHTML = svg(e.dataset.i));
+
+  // Year & reading time
+  $('#yr').textContent = new Date().getFullYear();
+  const words = $('#article').innerText.trim().split(/\s+/).length;
+  $('#readTime').textContent = Math.max(1, Math.round(words / 180));
+
+  // Build TOC
+  const secs = $$('section[data-toc]');
+  const tocHTML = secs.map(s => `<a href="#${s.id}"><span class="n">${s.dataset.num || '◆'}</span><span>${s.dataset.toc}</span></a>`).join('');
+  $('#toc').innerHTML = tocHTML; $('#toc2').innerHTML = tocHTML;
+  const tocLinks = $$('#toc a');
+
+  // Scroll handlers
+  const nav = $('#nav'), fab = $('#fab');
+  function onScroll() {
+    const h = document.documentElement;
+    const max = h.scrollHeight - h.clientHeight;
+    const p = max > 0 ? Math.min(100, h.scrollTop / max * 100) : 0;
+    $('#topbar').style.width = p + '%';
+    $('#pbar').style.width = p + '%';
+    $('#pct').textContent = Math.round(p) + '%';
+    nav.classList.toggle('solid', h.scrollTop > 40);
+    fab.classList.toggle('show', h.scrollTop > 700);
+  }
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  fab.onclick = () => scrollTo({ top: 0, behavior: 'smooth' });
+
+  // Scroll spy
+  const spy = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) {
+      $$('.toc a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+    }
+  }), { rootMargin: '-25% 0px -65% 0px' });
+  secs.forEach(s => spy.observe(s));
+
+  // Reveal
+  const rv = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); rv.unobserve(e.target); } }), { threshold: .04 });
+  $$('.reveal').forEach(el => rv.observe(el));
+
+  // Counters
+  const cnt = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    cnt.unobserve(e.target);
+    const to = +e.target.dataset.count; const t0 = performance.now();
+    (function tick(t) {
+      const k = Math.min(1, (t - t0) / 1100);
+      e.target.textContent = Math.round(to * (1 - Math.pow(1 - k, 3)));
+      if (k < 1) requestAnimationFrame(tick);
+    })(t0);
+  }), { threshold: .6 });
+  $$('[data-count]').forEach(el => cnt.observe(el));
+
+  // Tabs
+  $$('.tabs').forEach(tabs => {
+    const btns = [...tabs.querySelectorAll('[role="tab"]')];
+    btns.forEach(b => b.addEventListener('click', () => {
+      btns.forEach(x => {
+        const on = x === b;
+        x.setAttribute('aria-selected', on);
+        document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+      });
+    }));
+  });
+
+  // Hero anatomy legend
+  const entry = $('#anatEntry');
+  $$('.legend li').forEach(li => {
+    li.addEventListener('mouseenter', () => {
+      entry.classList.add('dim');
+      entry.querySelector(`.seg[data-k="${li.dataset.k}"]`).classList.add('on');
+    });
+    li.addEventListener('mouseleave', () => {
+      entry.classList.remove('dim');
+      $$('.seg.on').forEach(s => s.classList.remove('on'));
+    });
+  });
+
+  // Theme
+  function syncTheme() {
+    const dark = document.documentElement.classList.contains('dark');
+    $('#themeIco').innerHTML = svg(dark ? 'sun' : 'moon');
+  }
+  $('#themeBtn').onclick = () => {
+    document.documentElement.classList.toggle('dark');
+    try { localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+    syncTheme();
+  };
+  syncTheme();
+
+  // Drawer
+  const drawer = $('#drawer');
+  $('#menuBtn').onclick = () => drawer.classList.add('open');
+  $('#ov').onclick = $('#closeBtn').onclick = () => drawer.classList.remove('open');
+  $$('#toc2 a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('open')));
+</script>
+</body>
+</html>
